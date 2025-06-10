@@ -1,0 +1,1 @@
+Winter‘s chill fades,galaxies shine eternally.
